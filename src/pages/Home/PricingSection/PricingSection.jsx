@@ -1,13 +1,14 @@
 import SectionTitle from "../../../components/Title/SectionTitle";
 import { HiBadgeCheck } from "react-icons/hi";
+import { BsFire } from "react-icons/bs";
 
 const PricingSection = () => {
     return (
         <div className="w-full min-h-screen">
             <SectionTitle title={"Pricing & Packages"}></SectionTitle>
-            <div className="my-5 lg:mt-24 lg:mb-16 w-full flex justify-center items-start flex-wrap gap-3 lg:gap-8">
+            <div className="my-3 lg:mt-24 lg:mb-16 w-full flex justify-center items-start flex-wrap gap-5 lg:gap-8">
                 {/* Elite Pro */}
-                <div className="min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 transition-all delay-150 border-2 hover:bg-slate-800 hover:text-white hover:transform hover:-translate-y-5 hover:scale-105">
+                <div className="my-5 min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 transition-all delay-150 border-2 hover:bg-slate-800 hover:text-white hover:transform hover:-translate-y-5 hover:scale-105">
                     <div className="w-full">
                         <h2 className="text-center text-xl lg:text-3xl font-bold">
                             Elite Pro
@@ -56,13 +57,19 @@ const PricingSection = () => {
                     </div>
                 </div>
                 {/* Premium */}
-                <div className="min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 relative border-2 transform scale-110 transition-all delay-150 hover:border-2 hover:bg-slate-800 hover:text-white">
+                <div className="my-5 min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 relative border-2 transform scale-110 transition-all delay-150 hover:border-2 hover:bg-slate-800 hover:text-white">
                     <div className="w-3/4 absolute -top-5 left-10 bg-emerald-400 rounded-md text-white font-semibold py-1 ">
                         <h2 className="text-center">Most Popular</h2>
                     </div>
                     <div className="w-full">
-                        <h2 className="text-center text-xl lg:text-3xl font-bold">
-                            Premium
+                        <h2 className="text-center text-xl lg:text-3xl font-bold flex justify-center items-center">
+                            <span>
+                                <BsFire className="text-rose-400" />
+                            </span>
+                            <span className="mx-2">Premium</span>
+                            <span>
+                                <BsFire className="text-rose-400" />
+                            </span>
                         </h2>
                         <h4 className="text-center mt-2">
                             For Influencers, Artists and Creators
@@ -112,7 +119,7 @@ const PricingSection = () => {
                     </div>
                 </div>
                 {/* Platinum Plus */}
-                <div className="min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 transition-all delay-150 border-2 hover:bg-slate-800 hover:text-white hover:transform hover:-translate-y-5 hover:scale-105">
+                <div className="my-5 min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 transition-all delay-150 border-2 hover:bg-slate-800 hover:text-white hover:transform hover:-translate-y-5 hover:scale-105">
                     <div className="w-full">
                         <h2 className="text-center text-xl lg:text-3xl font-bold">
                             Platinum Plus
