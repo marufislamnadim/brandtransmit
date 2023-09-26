@@ -1,7 +1,7 @@
+import ContactUs from "./ContactSection/ContactUs";
 import HeroSection from "./HeroSection/HeroSection";
 import PricingSection from "./PricingSection/PricingSection";
 import ServicesSection from "./ServicesSection/ServicesSection";
-
 
 const Home = () => {
     return (
@@ -9,6 +9,7 @@ const Home = () => {
             <HeroSection></HeroSection>
             <ServicesSection></ServicesSection>
             <PricingSection></PricingSection>
+            <ContactUs></ContactUs>
         </div>
     );
 };

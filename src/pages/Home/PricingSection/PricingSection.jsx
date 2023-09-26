@@ -18,7 +18,7 @@ const PricingSection = () => {
                         </h4>
                     </div>
                     <div className="divider"></div>
-                    <h2>
+                    <h2 className="flex justify-center items-end gap-2">
                         <span className="text-xl font-semibold text-slate-500">
                             $
                         </span>{" "}
@@ -57,7 +57,7 @@ const PricingSection = () => {
                     </div>
                 </div>
                 {/* Premium */}
-                <div className="my-5 min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 relative border-2 transform scale-110 transition-all delay-150 hover:border-2 hover:bg-slate-800 hover:text-white">
+                <div className="my-5 min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 relative border-2 bg-slate-700 text-white transform scale-110 transition-all delay-150 hover:border-2 hover:bg-slate-800 hover:text-white">
                     <div className="w-3/4 absolute -top-5 left-10 bg-emerald-400 rounded-md text-white font-semibold py-1 ">
                         <h2 className="text-center">Most Popular</h2>
                     </div>
@@ -76,12 +76,12 @@ const PricingSection = () => {
                         </h4>
                     </div>
                     <div className="divider"></div>
-                    <h2>
+                    <h2 className="flex justify-center items-end gap-2">
                         <span className="text-xl font-semibold text-slate-500">
                             $
                         </span>{" "}
                         <span className="text-4xl font-semibold">799</span>
-                        <span className="text-xl font-semibold text-slate-500 capitalize">
+                        <span className="text-xl font-semibold text-slate-300 capitalize">
                             / full coverage
                         </span>
                     </h2>
@@ -129,7 +129,7 @@ const PricingSection = () => {
                         </h4>
                     </div>
                     <div className="divider"></div>
-                    <h2>
+                    <h2 className="flex justify-center items-end gap-2">
                         <span className="text-xl font-semibold text-slate-500">
                             $
                         </span>{" "}
