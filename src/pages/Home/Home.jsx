@@ -1,9 +1,14 @@
+import HeroSection from "./HeroSection/HeroSection";
+import PricingSection from "./PricingSection/PricingSection";
+import ServicesSection from "./ServicesSection/ServicesSection";
 
 
 const Home = () => {
     return (
-        <div className="w-full flex justify-center items-center min-h-screen">
-            <h2>This is Hero section</h2>
+        <div className="w-full flex flex-col justify-center items-center gap-y-10 lg:gap-y-16">
+            <HeroSection></HeroSection>
+            <ServicesSection></ServicesSection>
+            <PricingSection></PricingSection>
         </div>
     );
 };

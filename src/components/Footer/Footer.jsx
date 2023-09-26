@@ -89,7 +89,7 @@ const Footer = () => {
                 <nav>
                     <header className="footer-title">Newsletter</header>
                     <form>
-                        <fieldset className="form-control w-72 md:w-80">
+                        <fieldset className="form-control w-72 lg:w-80">
                             {/* <label className="label">
                                 <span className="label-text">
                                     Enter your email address
@@ -99,17 +99,17 @@ const Footer = () => {
                                 <input
                                     type="email"
                                     placeholder="username@site.com"
-                                    className="input input-bordered w-11/12 md:w-full pr-4 md:pr-16"
+                                    className="input input-bordered w-11/12 pr-4 md:pr-16"
                                     required
                                 />
-                                <button className="btn btn-info absolute top-0 right-1 md:right-0 rounded-l-none text-white">
+                                <button className="btn btn-info absolute top-0 right-1 md:right-0 rounded-l-none text-white capitalize">
                                     Subscribe
                                 </button>
                             </div>
                         </fieldset>
                     </form>
                     <header className="footer-title mt-2">We Accept</header>
-                    <div className="grid grid-flow-col gap-4">
+                    <div className="flex flex-wrap gap-4">
                         <BsPaypal className="text-2xl md:text-4xl text-sky-600"></BsPaypal>
                         <RiVisaFill className="text-2xl md:text-4xl text-blue-700"></RiVisaFill>
                         <SiJcb className="text-2xl md:text-4xl "></SiJcb>

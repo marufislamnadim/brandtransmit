@@ -1,0 +1,172 @@
+import SectionTitle from "../../../components/Title/SectionTitle";
+import { HiBadgeCheck } from "react-icons/hi";
+
+const PricingSection = () => {
+    return (
+        <div className="w-full min-h-screen">
+            <SectionTitle title={"Pricing & Packages"}></SectionTitle>
+            <div className="my-5 lg:mt-24 lg:mb-16 w-full flex justify-center items-start flex-wrap gap-3 lg:gap-8">
+                {/* Elite Pro */}
+                <div className="min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 transition-all delay-150 border-2 hover:bg-slate-800 hover:text-white hover:transform hover:-translate-y-5 hover:scale-105">
+                    <div className="w-full">
+                        <h2 className="text-center text-xl lg:text-3xl font-bold">
+                            Elite Pro
+                        </h2>
+                        <h4 className="text-center mt-2">
+                            For SEO experts and skilled writers
+                        </h4>
+                    </div>
+                    <div className="divider"></div>
+                    <h2>
+                        <span className="text-xl font-semibold text-slate-500">
+                            $
+                        </span>{" "}
+                        <span className="text-4xl font-semibold">499</span>
+                        <span className="text-xl font-semibold text-slate-500 capitalize">
+                            / full coverage
+                        </span>
+                    </h2>
+                    <div className="divider"></div>
+                    <div className="w-full">
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>We will publish your article</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>Publish on FOX, Google, NCN</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>Full report with live links</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>As seen on website trust badge</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>400+ publications guaranteed</p>
+                        </div>
+                        <div className="w-full mt-4">
+                            <button className="btn btn-info capitalize w-full text-white">
+                                get started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                {/* Premium */}
+                <div className="min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 relative border-2 transform scale-110 transition-all delay-150 hover:border-2 hover:bg-slate-800 hover:text-white">
+                    <div className="w-3/4 absolute -top-5 left-10 bg-emerald-400 rounded-md text-white font-semibold py-1 ">
+                        <h2 className="text-center">Most Popular</h2>
+                    </div>
+                    <div className="w-full">
+                        <h2 className="text-center text-xl lg:text-3xl font-bold">
+                            Premium
+                        </h2>
+                        <h4 className="text-center mt-2">
+                            For Influencers, Artists and Creators
+                        </h4>
+                    </div>
+                    <div className="divider"></div>
+                    <h2>
+                        <span className="text-xl font-semibold text-slate-500">
+                            $
+                        </span>{" "}
+                        <span className="text-4xl font-semibold">799</span>
+                        <span className="text-xl font-semibold text-slate-500 capitalize">
+                            / full coverage
+                        </span>
+                    </h2>
+                    <div className="divider"></div>
+                    <div className="w-full">
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>We will write & publish your article</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>Publish on FOX, Google, NCN</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>Full report with live links</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>As seen on website trust badge</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>500+ publications guaranteed</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>600 words article included</p>
+                        </div>
+                        <div className="w-full mt-4">
+                            <button className="btn btn-info capitalize w-full text-white">
+                                get started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                {/* Platinum Plus */}
+                <div className="min-h-[384px] w-80 rounded-md shadow-xl flex flex-col justify-start items-center p-4 transition-all delay-150 border-2 hover:bg-slate-800 hover:text-white hover:transform hover:-translate-y-5 hover:scale-105">
+                    <div className="w-full">
+                        <h2 className="text-center text-xl lg:text-3xl font-bold">
+                            Platinum Plus
+                        </h2>
+                        <h4 className="text-center mt-2">
+                            For Businesses and eCommerce
+                        </h4>
+                    </div>
+                    <div className="divider"></div>
+                    <h2>
+                        <span className="text-xl font-semibold text-slate-500">
+                            $
+                        </span>{" "}
+                        <span className="text-4xl font-semibold">1499</span>
+                        <span className="text-xl font-semibold text-slate-500 capitalize">
+                            / 3 months
+                        </span>
+                    </h2>
+                    <div className="divider"></div>
+                    <div className="w-full">
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>We will publish your article</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>3 months package, Best results</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>Publish on FOX, Google, NCN</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>Full report with live links</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>As seen on website trust badge</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>500+ publications guaranteed</p>
+                        </div>
+                        <div className="w-full mt-4">
+                            <button className="btn btn-info capitalize w-full text-white">
+                                get started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default PricingSection;
