@@ -11,7 +11,7 @@ const Navbar = () => {
     };
 
     return (
-        <nav className="bg-transparent backdrop-blur-md text-slate-700 p-4 sticky top-0 shadow-lg rounded-ee-md z-50">
+        <nav className="bg-white backdrop-blur-md text-slate-700 p-4 sticky top-0 shadow-lg rounded-ee-md z-50">
             <div className="flex justify-between items-center">
                 <div className="flex items-center">
                     {/* Brand Logo */}

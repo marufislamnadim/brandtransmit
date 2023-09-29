@@ -5,7 +5,7 @@ import { Helmet } from "react-helmet-async";
 
 const Main = () => {
     return (
-        <div className="w-full">
+        <div className="w-full bg-white">
             <Helmet>
                 <title>Brandtransmit | Home</title>
             </Helmet>
