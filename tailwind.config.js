@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {},
+    fontFamily: {
+      'nunito': ['nunito', 'sans-serif'],
+      'MyFont': [' "Poppins" ', 'serif'] // Ensure fonts with spaces have " " surrounding it.
+    },
   },
   plugins: [require("daisyui")],
 }

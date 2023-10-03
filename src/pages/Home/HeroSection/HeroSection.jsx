@@ -22,7 +22,7 @@ const HeroSection = () => {
         progressContent.current.textContent = `${Math.ceil(time / 1000)}s`;
     };
     return (
-        <div className="w-full flex justify-center items-center min-h-screen">
+        <div className="w-full flex justify-center items-center min-h-screen font-MyFont">
             <Swiper
                 spaceBetween={30}
                 centeredSlides={true}

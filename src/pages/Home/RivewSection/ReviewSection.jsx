@@ -15,7 +15,7 @@ import user3 from "../../../assets/users/pexels-mikhail-nilov.jpg";
 import user4 from "../../../assets/users/pexels-antoni-shkraba.jpg";
 const ReviewSection = () => {
     return (
-        <div className="w-full min-h-screen flex flex-col justify-center items-center">
+        <div className="w-full min-h-screen flex flex-col justify-center items-center font-MyFont">
             <SectionTitle title={"Happy Clients"}></SectionTitle>
             <div className="w-full mt-16">
                 <Swiper
@@ -54,7 +54,12 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        The article writing and publishing service from Brandtransmit is top-notch. They consistently deliver high-quality, well-researched articles that have helped establish us as an authority in our industry.
+                                            The article writing and publishing
+                                            service from Brandtransmit is
+                                            top-notch. They consistently deliver
+                                            high-quality, well-researched
+                                            articles that have helped establish
+                                            us as an authority in our industry.
                                         </q>
                                     </span>
                                 </h2>
@@ -86,7 +91,12 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        Working with Brandtransmit has been a breeze. Their team is responsive, professional, and truly understands our brand's needs. They've made managing our social media a stress-free experience.
+                                            Working with Brandtransmit has been
+                                            a breeze. Their team is responsive,
+                                            professional, and truly understands
+                                            our brand's needs. They've made
+                                            managing our social media a
+                                            stress-free experience.
                                         </q>
                                     </span>
                                 </h2>
@@ -118,7 +128,13 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        Brandtransmit's dedication to our success is evident in the results they've achieved. Their comprehensive approach and their exceptional writing skills, has had a positive impact on our brand's visibility and reputation.
+                                            Brandtransmit's dedication to our
+                                            success is evident in the results
+                                            they've achieved. Their
+                                            comprehensive approach and their
+                                            exceptional writing skills, has had
+                                            a positive impact on our brand's
+                                            visibility and reputation.
                                         </q>
                                     </span>
                                 </h2>
@@ -150,7 +166,12 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        Brandtransmit has been a game-changer for our social media presence. Their strategic approach and creative content have significantly boosted our online engagement. Highly recommended!
+                                            Brandtransmit has been a
+                                            game-changer for our social media
+                                            presence. Their strategic approach
+                                            and creative content have
+                                            significantly boosted our online
+                                            engagement. Highly recommended!
                                         </q>
                                     </span>
                                 </h2>
@@ -182,7 +203,12 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        The article writing and publishing service from Brandtransmit is top-notch. They consistently deliver high-quality, well-researched articles that have helped establish us as an authority in our industry.
+                                            The article writing and publishing
+                                            service from Brandtransmit is
+                                            top-notch. They consistently deliver
+                                            high-quality, well-researched
+                                            articles that have helped establish
+                                            us as an authority in our industry.
                                         </q>
                                     </span>
                                 </h2>

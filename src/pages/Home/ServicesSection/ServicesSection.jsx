@@ -4,9 +4,16 @@ import SectionTitle from "../../../components/Title/SectionTitle";
 
 const ServicesSection = () => {
     return (
-        <div className="w-full min-h-screen  flex flex-col justify-center items-center">
+        <div className="w-full min-h-screen  flex flex-col justify-center items-center font-MyFont">
             <SectionTitle title={"What You Can Expect ?"}></SectionTitle>
             <div className="w-full lg:w-10/12 flex flex-col gap-12 lg:pt-14 lg:pb-10">
+                <InfoCardFwd
+                    title={"Get featured on news sites in just 7 days!"}
+                    details={
+                        "Need more exposure? We've got you covered. Our team of experienced writers can craft the perfect news story to generate interest in your brand. We then publish the story on over 200 news sites to bring you massive exposure and even sales! Start today and be published in just 7 days."
+                    }
+                    picId={5}
+                ></InfoCardFwd>
                 <InfoCardRev
                     title={"Get SEEN"}
                     details={

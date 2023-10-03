@@ -4,7 +4,7 @@ import { BsFire } from "react-icons/bs";
 
 const PricingSection = () => {
     return (
-        <div id="pricing" className="w-full min-h-screen">
+        <div id="pricing" className="w-full min-h-screen font-MyFont">
             <SectionTitle title={"Pricing & Packages"}></SectionTitle>
             <div className="my-3 lg:mt-24 lg:mb-16 w-full flex justify-center items-start flex-wrap gap-5 lg:gap-8">
                 {/* Elite Pro */}
