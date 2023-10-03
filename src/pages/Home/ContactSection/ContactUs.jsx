@@ -6,7 +6,7 @@ import SectionTitle from "../../../components/Title/SectionTitle";
 
 const ContactUs = () => {
     return (
-        <div className="mx-auto">
+        <div id="contact" className="mx-auto">
             <SectionTitle title={"Get Connected"}></SectionTitle>
             <div className="flex justify-evenly items-center flex-wrap-reverse mt-5 mb-10 gap-10">
                 {/* Address */}

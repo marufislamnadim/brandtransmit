@@ -9,7 +9,10 @@ import "swiper/css/pagination";
 import { Pagination } from "swiper/modules";
 import SectionTitle from "../../../components/Title/SectionTitle";
 
-import user1 from "../../../assets/news_logo/user-1.png";
+import user1 from "../../../assets/users/pexels-Joseph-Fernandes.jpg";
+import user2 from "../../../assets/users/pexels-christina-morillo.jpg";
+import user3 from "../../../assets/users/pexels-mikhail-nilov.jpg";
+import user4 from "../../../assets/users/pexels-antoni-shkraba.jpg";
 const ReviewSection = () => {
     return (
         <div className="w-full min-h-screen flex flex-col justify-center items-center">
@@ -59,7 +62,7 @@ const ReviewSection = () => {
                                     <h2>
                                         <span className="text-2xl font-semibold italic">
                                             {" "}
-                                            Jhon Doe
+                                            Joseph Fernandes
                                         </span>
                                     </h2>
                                     <h2>
@@ -75,7 +78,7 @@ const ReviewSection = () => {
                             <div className="w-full flex justify-center items-center flex-col p-2 bg-base-300 rounded-lg shadow-lg ">
                                 <div className="w-36 h-36 rounded-full bg-base-200 overflow-hidden flex justify-center items-center">
                                     <img
-                                        src={user1}
+                                        src={user2}
                                         alt=""
                                         className="w-32 h-32 rounded-full p-1 bg-slate-200"
                                     />
@@ -91,12 +94,12 @@ const ReviewSection = () => {
                                     <h2>
                                         <span className="text-2xl font-semibold italic">
                                             {" "}
-                                            Jhon Doe
+                                            Christina Morillo
                                         </span>
                                     </h2>
                                     <h2>
-                                        <span>CEO, </span>
-                                        <span> Tesmo JTX</span>
+                                        <span>Chief Operation Officer, </span>
+                                        <span> Story Scroll Studios</span>
                                     </h2>
                                 </div>
                             </div>
@@ -107,7 +110,7 @@ const ReviewSection = () => {
                             <div className="w-full flex justify-center items-center flex-col p-2 bg-base-300 rounded-lg shadow-lg ">
                                 <div className="w-36 h-36 rounded-full bg-base-200 overflow-hidden flex justify-center items-center">
                                     <img
-                                        src={user1}
+                                        src={user3}
                                         alt=""
                                         className="w-32 h-32 rounded-full p-1 bg-slate-200"
                                     />
@@ -115,7 +118,7 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        Brandtransmit's dedication to our success is evident in the results they've achieved. Their comprehensive approach to social media marketing, combined with their exceptional writing skills, has had a positive impact on our brand's visibility and reputation.
+                                        Brandtransmit's dedication to our success is evident in the results they've achieved. Their comprehensive approach and their exceptional writing skills, has had a positive impact on our brand's visibility and reputation.
                                         </q>
                                     </span>
                                 </h2>
@@ -123,12 +126,12 @@ const ReviewSection = () => {
                                     <h2>
                                         <span className="text-2xl font-semibold italic">
                                             {" "}
-                                            Jhon Doe
+                                            Mikhail Schurle
                                         </span>
                                     </h2>
                                     <h2>
-                                        <span>CEO, </span>
-                                        <span> Tesmo JTX</span>
+                                        <span>Co Founder & Director, </span>
+                                        <span> MetaFusion Marketing</span>
                                     </h2>
                                 </div>
                             </div>
@@ -139,7 +142,7 @@ const ReviewSection = () => {
                             <div className="w-full flex justify-center items-center flex-col p-2 bg-base-300 rounded-lg shadow-lg ">
                                 <div className="w-36 h-36 rounded-full bg-base-200 overflow-hidden flex justify-center items-center">
                                     <img
-                                        src={user1}
+                                        src={user4}
                                         alt=""
                                         className="w-32 h-32 rounded-full p-1 bg-slate-200"
                                     />
@@ -155,12 +158,12 @@ const ReviewSection = () => {
                                     <h2>
                                         <span className="text-2xl font-semibold italic">
                                             {" "}
-                                            Jhon Doe
+                                            Antoni Shkraba
                                         </span>
                                     </h2>
                                     <h2>
-                                        <span>CEO, </span>
-                                        <span> Tesmo JTX</span>
+                                        <span>Editor, </span>
+                                        <span> Netro News</span>
                                     </h2>
                                 </div>
                             </div>
@@ -179,7 +182,7 @@ const ReviewSection = () => {
                                 <h2>
                                     <span>
                                         <q>
-                                        Working with Brandtransmit has been a breeze. Their team is responsive, professional, and truly understands our brand's needs. They've made managing our social media a stress-free experience.
+                                        The article writing and publishing service from Brandtransmit is top-notch. They consistently deliver high-quality, well-researched articles that have helped establish us as an authority in our industry.
                                         </q>
                                     </span>
                                 </h2>
@@ -187,7 +190,7 @@ const ReviewSection = () => {
                                     <h2>
                                         <span className="text-2xl font-semibold italic">
                                             {" "}
-                                            Jhon Doe
+                                            Joseph Fernandes
                                         </span>
                                     </h2>
                                     <h2>

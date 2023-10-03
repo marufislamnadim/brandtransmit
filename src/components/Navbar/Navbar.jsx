@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Link } from "react-scroll";
 import logoNav from "../../assets/logo_custome_for_nav-removebg.png";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,11 +15,14 @@ const Navbar = () => {
             <div className="flex justify-between items-center">
                 <div className="flex items-center">
                     {/* Brand Logo */}
-                    <img
-                        src={logoNav}
-                        alt="BrandTransmit"
-                        className="w-44 mr-2"
-                    />
+                    <Link to="/">
+                        <img
+                            src={logoNav}
+                            alt="BrandTransmit"
+                            className="w-44 mr-2"
+                        />
+                    </Link>
+
                     {/* <span className="text-lg font-semibold">BrandTransmit</span> */}
                 </div>
 
@@ -28,29 +31,25 @@ const Navbar = () => {
                     {/* Menu Items */}
                     <ul className="flex items-center space-x-4 font-semibold ">
                         <li>
-                            <Link to="home" spy={true} smooth={true}>
+                            <Link to="/" spy={true} smooth={true}>
                                 Home
                             </Link>
                         </li>
                         <li>
-                            <Link to="home" spy={true} smooth={true}>
+                            <Link spy={true} smooth={true}>
                                 Portfolio
                             </Link>
                         </li>
                         <li>
-                            <Link to="home" spy={true} smooth={true}>
-                                Services
-                            </Link>
+                            <a href="#pricing">Pricing</a>
                         </li>
                         <li>
-                            <Link to="home" spy={true} smooth={true}>
+                            <Link spy={true} smooth={true}>
                                 About
                             </Link>
                         </li>
                         <li>
-                            <Link to="home" spy={true} smooth={true}>
-                                Contact
-                            </Link>
+                            <a href="#contact">Contact</a>
                         </li>
                         {/* Add more menu items */}
                     </ul>

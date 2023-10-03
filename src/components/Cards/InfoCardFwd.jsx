@@ -1,5 +1,5 @@
-import photo1 from "../../assets/announce.jpg";
-import photo2 from "../../assets/announce-2.jpg";
+import photo1 from "../../assets/featured_post/seen.png";
+import photo2 from "../../assets/featured_post/social.png";
 import photo3 from "../../assets/announce-3.jpg";
 import photo4 from "../../assets/roi-1.png";
 const InfoCardFwd = ({ title, details, picId }) => {
@@ -29,9 +29,9 @@ const InfoCardFwd = ({ title, details, picId }) => {
                                 </span>
                             )}
                         </p>
-                        <button className="btn btn-info text-white">
+                        <a href="#pricing" className="btn btn-info text-white">
                             Get Started
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
