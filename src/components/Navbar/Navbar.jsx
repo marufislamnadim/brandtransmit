@@ -112,7 +112,7 @@ const Navbar = () => {
                         <ul>
                             <li>
                                 <Link
-                                    to="home"
+                                    to="/"
                                     spy={true}
                                     smooth={true}
                                     onClick={toggleMenu}
@@ -122,7 +122,6 @@ const Navbar = () => {
                             </li>
                             <li>
                                 <Link
-                                    to="home"
                                     spy={true}
                                     smooth={true}
                                     onClick={toggleMenu}
@@ -131,18 +130,10 @@ const Navbar = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link
-                                    to="home"
-                                    spy={true}
-                                    smooth={true}
-                                    onClick={toggleMenu}
-                                >
-                                    Services
-                                </Link>
+                                <a href="#pricing">Pricing</a>
                             </li>
                             <li>
                                 <Link
-                                    to="home"
                                     spy={true}
                                     smooth={true}
                                     onClick={toggleMenu}
@@ -151,14 +142,7 @@ const Navbar = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link
-                                    to="home"
-                                    spy={true}
-                                    smooth={true}
-                                    onClick={toggleMenu}
-                                >
-                                    Contact
-                                </Link>
+                                <a href="#contact">Contact</a>
                             </li>
                             {/* Add more menu items */}
                         </ul>

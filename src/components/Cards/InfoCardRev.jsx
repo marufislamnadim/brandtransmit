@@ -1,6 +1,6 @@
 import photo1 from "../../assets/featured_post/seen.png";
 import photo2 from "../../assets/featured_post/social.png";
-import photo3 from "../../assets/featured_post/abc_news.png";
+import photo3 from "../../assets/featured_post/success.jpeg";
 import photo4 from "../../assets/roi-1.png";
 const InfoCardRev = ({ title, details, picId }) => {
     let photoUrl =
