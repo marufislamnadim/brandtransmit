@@ -31,7 +31,7 @@ const PricingSection = () => {
                     <div className="w-full">
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>We will publish your article</p>
+                            <p>We will only publish your article</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
@@ -48,6 +48,14 @@ const PricingSection = () => {
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
                             <p>400+ publications guaranteed</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2">
+                            <HiBadgeCheck className="text-info"></HiBadgeCheck>
+                            <p>600 words article included</p>
+                        </div>
+                        <div className="flex justify-start items-center gap-2 min-h-[46px]">
+                            {/* <HiBadgeCheck className="text-info"></HiBadgeCheck> */}
+                            <p></p>
                         </div>
                         <div className="w-full mt-4">
                             <button className="btn btn-info capitalize w-full text-white">
@@ -105,11 +113,11 @@ const PricingSection = () => {
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>500+ publications guaranteed</p>
+                            <p>400+ publications guaranteed</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>600 words article included</p>
+                            <p>800 words article included</p>
                         </div>
                         <div className="w-full mt-4">
                             <button className="btn btn-info capitalize w-full text-white">
@@ -133,32 +141,32 @@ const PricingSection = () => {
                         <span className="text-xl font-semibold text-slate-500">
                             $
                         </span>{" "}
-                        <span className="text-4xl font-semibold">1499</span>
+                        <span className="text-4xl font-semibold">3000</span>
                         <span className="text-xl font-semibold text-slate-500 capitalize">
-                            / 3 months
+                            / per month
                         </span>
                     </h2>
                     <div className="divider"></div>
                     <div className="w-full">
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>We will publish your article</p>
+                            <p>Full PR coverage for one month</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>3 months package, Best results</p>
+                            <p>Advance SEO improvements</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>Publish on FOX, Google, NCN</p>
+                            <p>Maximum media outlets coverage</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>Full report with live links</p>
+                            <p>Full report with live links & statistics</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>
-                            <p>As seen on website trust badge</p>
+                            <p>Google and Bing indexing</p>
                         </div>
                         <div className="flex justify-start items-center gap-2">
                             <HiBadgeCheck className="text-info"></HiBadgeCheck>

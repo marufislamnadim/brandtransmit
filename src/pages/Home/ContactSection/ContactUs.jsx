@@ -22,10 +22,10 @@ const ContactUs = () => {
                             <FaPhoneSquareAlt className="text-xl"></FaPhoneSquareAlt>
                             <p>+8801581606075</p>
                         </div> */}
-                    <div className="flex justify-center items-center gap-2 my-2 ">
+                    {/* <div className="flex justify-center items-center gap-2 my-2 ">
                         <FaWhatsappSquare className="text-xl"></FaWhatsappSquare>
                         <p>+123 456 789</p>
-                    </div>
+                    </div> */}
                     <div className="flex justify-center items-center gap-2 my-2 ">
                         <GrMapLocation className="text-xl"></GrMapLocation>
                         <div className="">
