@@ -55,9 +55,9 @@ const Navbar = () => {
                     </ul>
 
                     {/* Get Appointment Button */}
-                    <button className="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded">
+                    <Link to={"https://calendly.com/appointment-brandtransmit/30min"} target="_blank" className="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded">
                         Get Appointment
-                    </button>
+                    </Link>
                 </div>
 
                 {/* Hamburger Menu Icon */}
