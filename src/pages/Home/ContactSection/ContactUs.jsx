@@ -3,6 +3,7 @@ import { FaWhatsappSquare } from "react-icons/fa";
 import { GrMapLocation } from "react-icons/gr";
 import { MdEmail } from "react-icons/md";
 import SectionTitle from "../../../components/Title/SectionTitle";
+import { Link } from "react-router-dom";
 
 const ContactUs = () => {
     return (
@@ -99,9 +100,9 @@ const ContactUs = () => {
                     <p>Thursday : 09:00 am - 05:00 pm</p>
                     <p>Friday : 09:00 am - 05:00 pm</p>
                     <p>Saturday : 09:00 am - 01:00 pm</p>
-                    <p className="my-4 btn btn-info btn-outline capitalize">
+                    <Link  to={"https://calendly.com/appointment-brandtransmit/30min"} target="_blank"  className="my-4 btn btn-info btn-outline capitalize">
                         Book An Appointment
-                    </p>
+                    </Link>
                 </div>
             </div>
         </div>
